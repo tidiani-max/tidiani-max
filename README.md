@@ -67,9 +67,9 @@
 `Python` `FastAPI` `Next.js` `PostgreSQL` `Redis` `Speech-to-Text`
 - Voice-first WhatsApp AI commerce assistant for merchants in Mali, featuring a custom Bambara & French speech-to-text pipeline for low-resource West African languages.
 
-#### 🏗️ [Chantier360](https://github.com/tidiani-max/chantier360) — Construction Management Platform
-`Python` `Django` `Django REST Framework` `React` `PostgreSQL` `Claude API`
-- Construction-management platform delivered to a live Malian construction company, featuring project dashboards, AI contract analysis (Claude API), and Email OTP / Google OAuth authentication.
+#### 🏗 Chantier360 — AI-Assisted Construction Takeoff & Management Platform
+Python Django Django REST Framework React PostgreSQL Claude API
+- AI-assisted construction management and takeoff platform built for a live Malian construction company, enabling automated analysis of building drawings and construction contracts to estimate materials, equipment, and resource requirements, secured with Email OTP and Google OAuth authentication.
 
 ---
 
