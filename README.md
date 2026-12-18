@@ -1,8 +1,8 @@
 <div align="center">
   <h1>
-  Hi there! I'm Cheick Tidiani Diawara
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="32px" alt="Waving Blob" />
-</h1>
+    Hi there! I'm Cheick Tidiani Diawara
+    <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="32px" alt="Waving Blob" />
+  </h1>
   <p>
     <strong>Backend & Cloud Software Engineer</strong> • <strong>Data & Applied AI Builder</strong>
   </p>
@@ -27,10 +27,12 @@
 ### 👨‍💻 About Me
 
 - 🎓 **B.Sc. in Computer Science (Cum Laude)** — Universitas Negeri Malang
-- ☁️ experienced in designing , building, deploying, and operating live production systems with Docker, CI/CD, Nginx, and AWS (`EC2`, `S3`, `RDS`)
-- 📄 **Published AI Researcher** — Causal modeling & AI alignment (*BUSINTA*, Vol. 10, No. 1, 2026)
-- 🌍 **Languages:** English (Fluent / IELTS 7.5), French (Fluent), Bambara (Native), Indonesian (Working Proficiency)
--  Open to **Remote** and **Relocation** opportunities
+- 💼 **Backend Engineering Intern** — PT. Inovasi Utama Nusantara (Jan–Jun 2025), building production Django features and AI data-processing pipelines
+- ☁️ **Experienced in designing, building, deploying, and operating** live production systems with Docker, CI/CD, Nginx, and AWS (`EC2`, `S3`, `RDS`)
+- 📄 **Published AI Researcher** — Causal modeling & AI alignment (*BUSINTA*, Vol. 10, No. 1, 2026) | Co-author, *CO-SCIENCE* (submitted, 2026)
+- 🏆 **Recognition:** National Software Design Participant (MTQMN XVIII) • Ministry of Digital Economy Recognition, Mali
+- 🌍 **Languages:** French (Native), Bambara (Native), English (Fluent / IELTS 7.5), Indonesian (Working Proficiency)
+- 📍 Open to **Remote**, **On-site**, and **Relocation** opportunities
 
 ---
 
@@ -45,7 +47,7 @@
 
 ---
 
-### Featured Projects
+### 🚀 Featured Projects
 
 #### 🛵 [Amanship](https://github.com/tidiani-max/amanship) — Quick-Commerce & AI Grocery Delivery Platform
 `TypeScript` `Node.js` `Express` `React Native / Expo` `PostgreSQL` `Computer Vision` `Xendit / QRIS`
@@ -55,9 +57,9 @@
 `TypeScript` `Full-Stack` `REST API` `Relational Database` `Payment Workflows`
 - Full-stack university tuition (*UKT*) billing and payment management system handling student fee tracking, payment verification workflows, and administrative reconciliation.
 
-#### ⛽ [FuelFinder Mali](https://github.com) — Account-Free Crowdsourced Crisis Platform
+#### ⛽ [FuelFinder Mali](https://github.com/tidiani-max/fuelfinder_mali) — Account-Free Crowdsourced Crisis Platform
 `Python` `Django 5.2` `PostgreSQL` `Redis` `Docker` `Google Maps API`
-- Built during Mali's national fuel shortage with Redis IP rate limiting, 12-hour record expiry, phonetic + Levenshtein station matching, and a heuristic consensus validation model (achieving **98% correct verification probability** at $K=5$ with 9 independent reporters; published in a peer-reviewed research paper).
+- Built during Mali's national fuel shortage with Redis IP rate limiting, 12-hour record expiry, phonetic + Levenshtein station matching, and a heuristic consensus validation model (achieving **98% correct verification probability** at K = 5 with 9 independent reporters; submitted to *CO-SCIENCE*, 2026).
 
 #### 💬 [IntaraSalesAI](https://github.com/tidiani-max/IntaraSalesAI) — Conversational AI Sales & CRM Platform
 `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Redis` `Next.js` `Docker` `AWS`
@@ -67,8 +69,8 @@
 `Python` `FastAPI` `Next.js` `PostgreSQL` `Redis` `Speech-to-Text`
 - Voice-first WhatsApp AI commerce assistant for merchants in Mali, featuring a custom Bambara & French speech-to-text pipeline for low-resource West African languages.
 
-#### 🏗  —[Chantier360](https://github.com/tidiani-max/Chantier360) AI-Assisted Construction Takeoff & Management Platform
-Python Django Django REST Framework React PostgreSQL Claude API
+#### 🏗️ [Chantier360](https://github.com/tidiani-max/Chantier360) — AI-Assisted Construction Takeoff & Management Platform
+`Python` `Django` `Django REST Framework` `React` `PostgreSQL` `Claude API`
 - AI-assisted construction management and takeoff platform built for a live Malian construction company, enabling automated analysis of building drawings and construction contracts to estimate materials, equipment, and resource requirements, secured with Email OTP and Google OAuth authentication.
 
 ---
